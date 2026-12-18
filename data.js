@@ -1,5 +1,5 @@
 const profile = {
-  name: "Ex花期雨季",
+  name: "刘铄懿 · Ex花期雨季",
   role: "游戏制作者",
   school: "浙江传媒学院",
   grade: "2026 级学生",
